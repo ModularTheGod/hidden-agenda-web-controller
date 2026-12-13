@@ -1,0 +1,18 @@
+{
+  "name": "hidden-agenda-web-controller",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Play Hidden Agenda (PS4 PlayLink) from phone browsers on your home network, without the delisted companion app.",
+  "license": "UNLICENSED",
+  "bin": {
+    "hidden-agenda-bridge": "bin/hidden-agenda-bridge.js"
+  },
+  "scripts": {
+    "start": "node bin/hidden-agenda-bridge.js",
+    "demo": "node bin/hidden-agenda-bridge.js --demo",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

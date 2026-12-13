@@ -1,0 +1,22 @@
+# Game binaries, extracted assets, and captures (never commit)
+*.apk
+*.pak
+*.obb
+*.obb.png
+*.so
+*.pcap
+*.pcapng
+*.cap
+
+# Local environments and dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

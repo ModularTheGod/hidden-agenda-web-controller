@@ -1,0 +1,9 @@
+{
+  "name": "Hidden Agenda",
+  "short_name": "Hidden Agenda",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0f14",
+  "theme_color": "#0d0f14"
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0d0f14">
+  <title>Hidden Agenda</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span id="dot" class="dot"></span>
+    <strong id="who">Hidden Agenda</strong>
+    <span id="link" class="muted">connecting…</span>
+  </header>
+
+  <main id="join" hidden>
+    <h1>Join the game</h1>
+    <label>Your name
+      <input id="name" maxlength="24" autocomplete="nickname" autocapitalize="words" placeholder="Name">
+    </label>
+    <div id="consoles"></div>
+    <p id="joinError" class="error" hidden></p>
+    <button id="joinBtn" class="primary" disabled>Join</button>
+    <p class="muted small">Start Hidden Agenda on the PlayStation and stay on the screen that asks players to join.</p>
+  </main>
+
+  <main id="play" hidden>
+    <div id="feed">
+    <section id="statusBar" class="bar">
+      <span id="score" class="pill" hidden></span>
+      <span class="pill">Takeovers <b id="credits">0</b></span>
+      <span class="meter"><span id="progress"></span></span>
+      <button id="takeoverBtn" class="danger" disabled>Takeover</button>
+    </section>
+
+    <section id="sync" class="card attention" hidden>
+      <p id="syncText">The game is waiting for you.</p>
+      <button id="syncBtn" class="primary">Continue</button>
+    </section>
+
+    <section id="agenda" class="card secret" hidden>
+      <div class="row">
+        <h2>Hidden agenda</h2>
+        <button id="agendaToggle" class="ghost">Show</button>
+      </div>
+      <div id="agendaBody" hidden>
+        <h3 id="agendaTitle"></h3>
+        <p id="agendaHint"></p>
+        <p id="agendaValue" class="muted small"></p>
+      </div>
+      <button id="agendaAck" class="primary" hidden>Got it</button>
+    </section>
+
+    <section id="choices"></section>
+
+    <section id="hint" class="card" hidden>
+      <h2 id="hintTitle"></h2>
+      <p id="hintText"></p>
+    </section>
+
+    <section id="ended" class="card" hidden>
+      <h2>Game over</h2>
+      <p>The console ended the game.</p>
+    </section>
+
+    <details id="logbookWrap">
+      <summary>Logbook</summary>
+      <div id="logbook" class="muted small">Nothing yet.</div>
+    </details>
+    </div>
+
+    <section id="padWrap">
+      <div id="pad">
+        <span id="cursor"></span>
+        <span id="padHint">Drag here to move your cursor.<br>Hold it on a choice to vote.</span>
+      </div>
+    </section>
+
+    <footer>
+      <button id="pauseBtn" class="ghost" hidden>Pause</button>
+      <button id="leaveBtn" class="ghost">Leave</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
