@@ -16,7 +16,7 @@ This is an unofficial fan project. It is not affiliated with or endorsed by Sony
 ## What you need
 
 - A computer on the same Wi-Fi/network as the PlayStation (Mac, Windows or Linux).
-- [Node.js](https://nodejs.org/) 18 or newer. There are no other dependencies and no `npm install`.
+- [Node.js](https://nodejs.org/) 20 or newer. There are no other dependencies and no `npm install`.
 - The game's network ports free on that computer: UDP **8889** and **8890** in. If the firewall asks, click **Allow**.
 
 ## Play
