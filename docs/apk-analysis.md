@@ -10,7 +10,7 @@
 | Signer | Supermassive Games |
 | Size | `82,956,722` bytes (~79 MB) |
 | MD5 | `0b2c29a5764c54c38e8ff2b4ac1e9087` |
-| Source | Internet Archive `play-link-apps-archive` (`PlayLink apps archive.zip`) |
+| Source | A public archive of PlayLink apps |
 
 ## Archive Layout
 

@@ -26,7 +26,12 @@ function client(url) {
   return { ws, inbox, opened, wait, send: (o) => ws.send(JSON.stringify(o)) };
 }
 
-test('phone page joins through the WebSocket and sees its own state', async (t) => {
+// The client side of this test uses Node's built-in WebSocket: Node 22+, or Node 20 with
+// --experimental-websocket. The bridge itself does not need it.
+const noWebSocket =
+  typeof WebSocket === 'undefined' && 'needs a built-in WebSocket client (Node 22+, or Node 20 with --experimental-websocket)';
+
+test('phone page joins through the WebSocket and sees its own state', { skip: noWebSocket }, async (t) => {
   const base = 29960;
   const ports = { discovery: base, client: base + 1, console: base + 2 };
   const bridge = new Bridge({ consoleHost: '127.0.0.1', ports });
